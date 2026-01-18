@@ -3,6 +3,7 @@
 
 export default {
   root: "src",
+  base: process.env.CI ? "/potential-engine/" : "/",
   title: "depanalysis Reports",
   pages: [
     {name: "Home", path: "/"},
